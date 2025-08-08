@@ -1,0 +1,324 @@
+*{
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+ol,ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+p{
+    font-family: "PT Sans", sans-serif;
+}
+.wrapper_full{
+    
+}
+.wrapper{
+    width: 960px;
+    margin: 0 auto;
+}
+/* header part start */
+.header_part{
+    width: 100%;
+    background: url('../images/Bg-Banner.jpg');
+}
+.nav{
+    margin: 0 10px;
+    padding-top: 33px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.nav_logo{
+    display: flex;
+    align-items: center;
+}
+.nav_logo img{
+    margin-right: 9px;
+}
+.nav_logo img img{
+    width: 43px;
+    height: 17px;
+}
+.nav_logo h2{
+    font-size: 30px;
+    font-family: "PT Sans", sans-serif;
+    font-weight: 600;
+}
+.menu_item{
+
+}
+.menu_item ul{
+    display: flex;
+}
+.menu_item ul li{
+    margin: 0 35px;
+}
+.menu_item ul li:last-child{
+    margin-right: 0;
+}
+.menu_item ul li a{
+    font-size: 22px;
+    font-family: "PT Sans", sans-serif;
+    font-weight: 600;
+    color: #010101;
+    transition: 0.4s;
+}
+.menu_item ul li a:hover{
+    color: white;
+}
+
+.hero_aria{
+    margin: 0 10px;
+    padding-top: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.hero_aria_left{
+    width: 400px;
+}
+.hero_aria_left h2{
+    font-size: 32px;
+    font-family: "PT Sans", sans-serif;
+    font-weight: 700;
+}
+.hero_aria_left h4{
+    font-size: 20px;
+    font-family: "PT Sans", sans-serif;
+    font-weight: 400;
+    padding: 28px 0;
+}
+.hero_aria_social_icon{
+    padding-top: 45px
+}
+.hero_aria_social_icon a i{
+    display: inline-block;
+    padding: 0 20px;
+    font-size: 42px;
+    color: black;
+}
+.hero_aria_social_icon a i:first-child{
+    padding-left: 0;
+}
+
+.heroaria_right{
+    margin-right: 40px;
+}
+.hero_aria_box-1{
+    width: 320px;
+    height: 470px;
+    background-color: white;
+    border-radius: 20px;
+    position: relative;
+}
+.hero_aria_box-2{
+    width: 290px;
+    height: 385px;
+    background-color: rgb(0, 0, 0);
+    position: absolute;
+    left: 5%;
+    top: 8%;
+}
+.hero_aria_box-2_logo{
+    display: flex;
+    align-items: center;
+    position: absolute;
+    top: 40%;
+    left: 20%;
+}
+.hero_aria_box-2_logo IMG{
+    padding-right: 10PX;
+}
+
+.hero_aria_box-2_logo P{
+    color: rgb(255, 187, 0);
+    font-size: 30px;
+    font-weight: 700;
+}
+.heroaria_round{
+    padding-top: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 50px;
+}
+.heroaria_round img{
+    margin: 0 4px;
+}
+/* header part end */
+
+/* Tinyone features part start */
+.tinyone_part{
+    padding-top: 122px;
+    padding-bottom: 77px;
+}
+.tinyone_title{
+    text-align: center;
+}
+.tinyone_title h2{
+    padding-bottom: 20px;
+    font-size: 32px;
+    font-family: "PT Sans", sans-serif;
+    font-weight: 600;
+}
+.tinyone_title p{
+    width: 737px;
+    margin: 0 auto;
+    padding-bottom: 95px;
+    color: #313841;
+}
+.tinyone_box_parent{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: space-between;
+    align-items: center;
+}
+.box{
+    margin: 0 10px;
+    width: 310px;
+    height: 115px;
+    text-align: center;
+    display: flex;
+    margin-bottom: 90px;
+}
+.box_icon{
+    font-size: 50px;
+    margin-right: 34px;
+}
+.box_tex{
+    width: 197px;
+}
+.box_tex h4{
+    font-family: "PT Sans", sans-serif;
+    font-size: 22px;
+    font-weight: 400;
+    text-align: start;
+    padding-bottom: 16px;
+}
+.box_tex p{
+    font-size: 16px;
+    font-family: Myriad Pro;
+    text-align: justify;
+    color: #ababab;
+}
+/* Tinyone features part end */
+
+/* footer part start */
+.keep_to_tuch_part{
+background-color: #010101;
+width: 100%;
+padding-bottom: 140px;
+}
+.keep_to_tuch_title{
+    padding-top: 52px;
+}
+.keep_to_tuch_title h2{
+    text-align: center;
+    padding-bottom: 20px;
+    font-size: 32px;
+    font-family: "PT Sans", sans-serif;
+    font-weight: 600;
+    color: #fcdb00;
+}
+.keep_to_tuch_title p{
+    text-align: center;
+    width: 737px;
+    margin: 0 auto;
+    padding-bottom: 50px;
+    font-family: "PT Sans", sans-serif;
+    font-size: 20px;
+    color: #898989;
+}
+.form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 50px;
+}
+form input{
+    width: 555px;
+    height: 50px;
+    padding: 7px 150px;
+    border: none;
+    margin: 0 11px;
+    padding-left: 25px;
+    border-radius: 5px;
+}
+button {
+    width: 132px;
+    height: 50px;
+    background-color: #fcdb00;
+    border: none;
+    font-size: 16px;
+    text-transform: uppercase;
+    font-weight: 600;
+    margin: 0 11px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+button:hover{
+    background-color: white;
+    color: rgb(0, 0, 0);
+}
+.footer_social_icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 222px;
+}
+.footer_social_icon ul{
+    display: flex;
+}
+.footer_social_icon ul li{
+    background-color: #fcdb00;
+    margin: 0 22px;
+    border-radius: 20%;
+}
+.footer_social_icon ul li a{
+    display: inline-block;
+    font-size: 42px;
+    width: 60px;
+    height: 60px;
+    text-align: center;
+    line-height: 1.5;
+    color: #010101;
+    transition: 0.5s;
+}
+.footer_social_icon ul li a:hover{
+    background-color: white;
+    border-radius: 20%;
+}
+.footer_botton{
+    display: flex;
+}
+.halovietnam_company{
+    width: 300px;
+    margin: 0 10px;
+    color: #d4d4d4;
+    font-size: 16PX;
+}
+.example{
+    width: 140px;
+    margin: 0 10px;
+    color: #d4d4d4;
+    font-size: 16PX;
+}
+.Contact{
+    width: 140px;
+    margin: 0 10px;
+    color: #d4d4d4;
+    font-size: 16PX;
+}
+.Media{
+    width: 140px;
+    margin: 0 10px;
+    color: #d4d4d4;
+    font-size: 16PX;
+}
+/* footer part end */
